@@ -1,0 +1,14 @@
+feature,importance
+failed_login_attempts,1.2021024795596413
+is_high_risk_country,1.0150647875987662
+transaction_amount,0.9938334713072059
+amount_group_Medium,0.35202276398439325
+amount_group_Low,0.2999420481101746
+fraud_percent,0.1829495526760796
+transaction_type_online,0.17920387858790307
+user_id,0.05707245045607866
+device_type_ios,0.05644810181149874
+transaction_type_pos,0.04604414740672393
+city_code,0.034245759808719876
+account_age_months,0.02177484177800637
+device_type_web,0.005535920691175024
